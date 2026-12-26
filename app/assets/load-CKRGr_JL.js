@@ -1,0 +1,1 @@
+export{x as picture}from"./scene-DL2g4Vfo.js";
