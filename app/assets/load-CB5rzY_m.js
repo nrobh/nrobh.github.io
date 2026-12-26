@@ -1,0 +1,1 @@
+export{x as picture}from"./scene-Djy0wkUK.js";
