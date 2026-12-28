@@ -1,19 +1,21 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>(() => { let bad = 0; const k = 'nrobh.lost', far = () => { try { return +(sessionStorage.getItem(k) || 0); } catch { return 9; } }; addEventListener('error', e => { if (bad || !/^(SCRIPT|LINK)$/.test(e.target.tagName || '') || e.target.dataset.more) return; bad = 1; const n = far(); if (n < 3) { sessionStorage.setItem(k, n + 1); setTimeout(() => location.reload(), 700 * (n + 1)); } }, true); let f = 0; document.fonts?.addEventListener('loadingerror', () => { if (f++ < 4) setTimeout(() => { for (const l of document.querySelectorAll('link[rel=stylesheet]')) { const c = l.cloneNode(); c.dataset.more = 1; c.onload = () => l.remove(); l.after(c); } }, 600 * 2 ** f); }); addEventListener('load', () => setTimeout(() => { if (!bad && far() < 9) sessionStorage.removeItem(k); }, 1000)); })();</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex">
   <title>For parents and teachers | nrobh</title>
   <script>/* A student's home is the garage. Old links to the student dashboard lead there too. */ const home = () => { if (/^#(kid|teen)\b/.test(location.hash)) location.replace('garage.html'); }; home(); addEventListener('hashchange', home);</script>
   <link rel="icon" href="./assets/block1-sYMIe-Uq.webp">
-  <script type="module" crossorigin src="./assets/index-Be0fVJ5w.js"></script>
+  <script type="module" crossorigin src="./assets/index-D01bhzFw.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CJBWwFnl.js">
-  <link rel="modulepreload" crossorigin href="./assets/key-BJ_VaeUM.js">
-  <link rel="modulepreload" crossorigin href="./assets/reflections-C6UgGclz.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-lnCZ_ccI.js">
-  <link rel="modulepreload" crossorigin href="./assets/kit-BZ0iWSPB.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-6V1WxChp.js">
+  <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-NeWYOh1-.js">
+  <link rel="modulepreload" crossorigin href="./assets/reflections-CgW4hEcl.js">
+  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-DicaUhiQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-B0q8kUfl.js">
+  <link rel="modulepreload" crossorigin href="./assets/kit-ug6ckeGx.js">
   <link rel="stylesheet" crossorigin href="./assets/index-sn0bevB2.css">
 </head>
 <body>

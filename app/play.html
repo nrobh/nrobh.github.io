@@ -1,21 +1,23 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>(() => { let bad = 0; const k = 'nrobh.lost', far = () => { try { return +(sessionStorage.getItem(k) || 0); } catch { return 9; } }; addEventListener('error', e => { if (bad || !/^(SCRIPT|LINK)$/.test(e.target.tagName || '') || e.target.dataset.more) return; bad = 1; const n = far(); if (n < 3) { sessionStorage.setItem(k, n + 1); setTimeout(() => location.reload(), 700 * (n + 1)); } }, true); let f = 0; document.fonts?.addEventListener('loadingerror', () => { if (f++ < 4) setTimeout(() => { for (const l of document.querySelectorAll('link[rel=stylesheet]')) { const c = l.cloneNode(); c.dataset.more = 1; c.onload = () => l.remove(); l.after(c); } }, 600 * 2 ** f); }); addEventListener('load', () => setTimeout(() => { if (!bad && far() < 9) sessionStorage.removeItem(k); }, 1000)); })();</script>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Teach your robot | nrobh</title><meta name="theme-color" content="#ace4ff"><meta name="robots" content="noindex">
-  <link rel="icon" href="./assets/block1-sYMIe-Uq.webp">
+  <link rel="icon" href="./assets/block1-sYMIe-Uq.webp"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png">
   <style>@view-transition{navigation:auto}</style>
-  <script type="module" crossorigin src="./assets/play-IzaN-Tos.js"></script>
+  <script type="module" crossorigin src="./assets/play-BoQWPK8u.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CJBWwFnl.js">
-  <link rel="modulepreload" crossorigin href="./assets/key-BJ_VaeUM.js">
-  <link rel="modulepreload" crossorigin href="./assets/kit-BZ0iWSPB.js">
-  <link rel="modulepreload" crossorigin href="./assets/reflections-C6UgGclz.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-lnCZ_ccI.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-6V1WxChp.js">
+  <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-NeWYOh1-.js">
+  <link rel="modulepreload" crossorigin href="./assets/kit-ug6ckeGx.js">
+  <link rel="modulepreload" crossorigin href="./assets/reflections-CgW4hEcl.js">
+  <link rel="modulepreload" crossorigin href="./assets/BufferGeometryUtils-DicaUhiQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-B0q8kUfl.js">
   <link rel="modulepreload" crossorigin href="./assets/sound-DU2GZFJm.js">
   <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-Dguy5Ttd.js">
-  <link rel="modulepreload" crossorigin href="./assets/places-Cfzhaiwt.js">
-  <link rel="modulepreload" crossorigin href="./assets/saved-Dh08nuNB.js">
+  <link rel="modulepreload" crossorigin href="./assets/places-CWeBfvmu.js">
+  <link rel="modulepreload" crossorigin href="./assets/saved-Dl6i-5Sy.js">
   <link rel="stylesheet" crossorigin href="./assets/play-Ba8OP2DE.css">
 </head>
 <body><div id="root"></div><noscript>Turn on JavaScript to open nrobh.</noscript></body>

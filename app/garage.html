@@ -1,23 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>(() => { let bad = 0; const k = 'nrobh.lost', far = () => { try { return +(sessionStorage.getItem(k) || 0); } catch { return 9; } }; addEventListener('error', e => { if (bad || !/^(SCRIPT|LINK)$/.test(e.target.tagName || '') || e.target.dataset.more) return; bad = 1; const n = far(); if (n < 3) { sessionStorage.setItem(k, n + 1); setTimeout(() => location.reload(), 700 * (n + 1)); } }, true); let f = 0; document.fonts?.addEventListener('loadingerror', () => { if (f++ < 4) setTimeout(() => { for (const l of document.querySelectorAll('link[rel=stylesheet]')) { const c = l.cloneNode(); c.dataset.more = 1; c.onload = () => l.remove(); l.after(c); } }, 600 * 2 ** f); }); addEventListener('load', () => setTimeout(() => { if (!bad && far() < 9) sessionStorage.removeItem(k); }, 1000)); })();</script>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>The garage | nrobh</title><meta name="theme-color" content="#e6e9f2"><meta name="robots" content="noindex">
-  <link rel="icon" href="./assets/block1-sYMIe-Uq.webp">
+  <link rel="icon" href="./assets/block1-sYMIe-Uq.webp"><link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png">
   <style>@view-transition{navigation:auto}</style>
   <script>/* Somebody walked in through the door of the front page: its last picture is up before anything else has loaded, so nothing flashes white. */ try { var p = location.hash === '#bench' && sessionStorage.getItem('nrobh.door'); if (p && p.indexOf('data:image/') === 0) document.documentElement.style.background = 'center / cover fixed url("' + p + '")'; } catch (e) {}</script>
-  <script type="module" crossorigin src="./assets/garage-BPH_p6_l.js"></script>
+  <script type="module" crossorigin src="./assets/garage-pWzxFqwN.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CJBWwFnl.js">
-  <link rel="modulepreload" crossorigin href="./assets/key-BJ_VaeUM.js">
-  <link rel="modulepreload" crossorigin href="./assets/kit-BZ0iWSPB.js">
-  <link rel="modulepreload" crossorigin href="./assets/world-4-CR7VwccE.js">
-  <link rel="modulepreload" crossorigin href="./assets/trip-Bn3cMhWD.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-6V1WxChp.js">
+  <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-NeWYOh1-.js">
+  <link rel="modulepreload" crossorigin href="./assets/kit-ug6ckeGx.js">
+  <link rel="modulepreload" crossorigin href="./assets/job-CFYsHJVZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/trip-BZxWpKSx.js">
   <link rel="modulepreload" crossorigin href="./assets/sound-DU2GZFJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/reflections-CgW4hEcl.js">
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-Dguy5Ttd.js">
+  <link rel="modulepreload" crossorigin href="./assets/world-4-Bbjao5NM.js">
   <link rel="modulepreload" crossorigin href="./assets/led-CgprCvzR.js">
-  <link rel="modulepreload" crossorigin href="./assets/way-CNom1C6s.js">
-  <link rel="modulepreload" crossorigin href="./assets/saved-Dh08nuNB.js">
-  <link rel="stylesheet" crossorigin href="./assets/garage-C3leV9qg.css">
+  <link rel="modulepreload" crossorigin href="./assets/auto-FxFXeBT_.js">
+  <link rel="modulepreload" crossorigin href="./assets/ohm-DZTFovhA.js">
+  <link rel="modulepreload" crossorigin href="./assets/ohm-wide-room-R4G129P_.js">
+  <link rel="modulepreload" crossorigin href="./assets/springs-ohOmUezv.js">
+  <link rel="modulepreload" crossorigin href="./assets/own-C2h8lGWf.js">
+  <link rel="modulepreload" crossorigin href="./assets/made-CS8AmCke.js">
+  <link rel="modulepreload" crossorigin href="./assets/saved-Dl6i-5Sy.js">
+  <link rel="stylesheet" crossorigin href="./assets/garage-CKy49x7k.css">
 </head>
 <body><div id="root"></div><noscript>Turn on JavaScript to open nrobh.</noscript></body>
 </html>
